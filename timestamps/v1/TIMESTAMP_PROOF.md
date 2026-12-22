@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-22 11:55:00 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `cc9cdbdf6a46def2c09cb8c676cc1d03536fbb854ead3af7e97009c0e9981320`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-22 11:54:54 UTC** (signed by DigiCert, serial `0x0708DCAB40C3D42B9DAEAB643257A0A3`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-22 11:54 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981173 at 2026-12-22 12:41:26 UTC** (block hash `0000000000000000000186eaf493ff498f0823ccb5359692a1a8ab6a0cf12d16`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `cc9cdbdf6a46def2c09cb8c676cc1d03536fbb854ead3af7e97009c0e9981320`) at **`2026-12-22 11:54:54 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `weibel_threshold_every_amplitude_v1.pdf.tsr` certifies `weibel_threshold_every_amplitude_v1.pdf` (SHA-256 `d4ed8e153a87e0ba9fdba85d7a89bbfce24658320acf5f1c821c2f1419b31fba`) at **`2026-12-22 11:54:54 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `cc9cdbdf6a46def2c09cb8c676cc1d03536fbb854ead3af7e97009c0e9981320`) — **Pending Bitcoin confirmation — submitted 2026-12-22 11:54 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `weibel_threshold_every_amplitude_v1.pdf.ots` certifies `weibel_threshold_every_amplitude_v1.pdf` (SHA-256 `d4ed8e153a87e0ba9fdba85d7a89bbfce24658320acf5f1c821c2f1419b31fba`) — **Pending Bitcoin confirmation — submitted 2026-12-22 11:54 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `cc9cdbdf6a46def2c09cb8c676cc1d03536fbb854ead3af7e97009c0e9981320`) — **Confirmed in Bitcoin block #981173 at `2026-12-22 12:41:26 UTC`** (block `0000000000000000000186eaf493ff498f0823ccb5359692a1a8ab6a0cf12d16`).
+- **OpenTimestamps (`.ots`):** `weibel_threshold_every_amplitude_v1.pdf.ots` certifies `weibel_threshold_every_amplitude_v1.pdf` (SHA-256 `d4ed8e153a87e0ba9fdba85d7a89bbfce24658320acf5f1c821c2f1419b31fba`) — **Confirmed in Bitcoin block #981173 at `2026-12-22 12:41:26 UTC`** (block `0000000000000000000186eaf493ff498f0823ccb5359692a1a8ab6a0cf12d16`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25525234
