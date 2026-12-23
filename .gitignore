@@ -1,0 +1,4 @@
+.lake/
+.last_*
+__pycache__/
+*.log
