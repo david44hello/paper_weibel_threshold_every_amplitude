@@ -1,0 +1,7 @@
+$ python3 unsymmetric_beams_verify.py all
+Python 3.14.4  numpy 2.3.5  mpmath 1.2.1
+proved: region I   5927 boxes, 0 s
+proved: region II  54495 boxes, 1 s
+proved: region III 931 boxes, 0 s
+proved: the inequality on all three regions, 61353 boxes
+exit code 0, 1.762 seconds on one core, 2026-12-24 UTC

@@ -1,25 +1,32 @@
 # Weibel Instability Threshold Proven Exact at Every Amplitude for Equal-Temperature Plasma Beams
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v2` (2026-12-23)  
+**Version:** `v3` (2026-12-24)  
 **Permanent record:** https://mathpreprints.org/KKVMQ.CRSNT  
-**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25563816  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25589544  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25525233
 
 ## Abstract
 
-Collisionless plasmas with counter-streaming beams or an anisotropic velocity distribution generate magnetic fields through the Weibel and current-filamentation instabilities, a leading explanation for the fields of astrophysical shocks and laser-produced plasmas. Linear theory gives the threshold, but it cannot say whether large disturbances can do what small ones cannot. We answer this for the nonlinear Vlasov–Maxwell equations with fixed ions and fields that do not vary along the beams. For drifting thermal electron beams without net current that share one temperature T in the frame of the box, the linear threshold is exact at every amplitude: in one dimension for all such beams, nonrelativistic or relativistic, and in two dimensions for all except very fast unsymmetric relativistic beams, which we leave open. In one dimension, if (kc/ω_p)² exceeds m⟨V²⟩/T for the longest wavelength in the box, with ⟨V²⟩ the mean square drift in the distribution of the conserved canonical momentum, then the field energy is at most an explicit multiple of the free energy of the initial disturbance, for as long as the solution exists; for longer waves the linearized equations have growing modes. For drift distributions with a finite exponential moment this multiple cannot be lowered, even for plasmas that start without a magnetic field. In two dimensions a bound that also contains the initial entropy at each canonical momentum has the same threshold, in every rectangular box in the plane across the beams. For unsymmetric relativistic beams its proof is computer-assisted and covers drift speeds up to 0.9 c. For nonrelativistic beams that are colder along the drift than across it, the linear threshold in one dimension remains exact if every beam is fast enough, or if the mean square canonical momentum along the drift is at least (3/2) mT, with T the temperature across it. The number 3/2 is optimal, and below it the threshold can fail: two unequal cold beams can be linearly stable at every wavelength and still have magnetized states whose magnetic energy stays above a positive level for as long as the solution exists. The mechanism is that canonical momentum is conserved along every orbit, so drift energy can be released only by concentrating particles of equal canonical momentum, and that must heat them. The proofs use the Lebedev–Milin inequality, a new entropy inequality on the torus and a new variance inequality on the circle. Simulations with independent codes agree with the bounds; in one of them, specially prepared starts come within 0.03 % of the optimal bound.
+Counter-streaming electron beams generate magnetic fields through the Weibel instability. Linear theory gives a critical wavelength, and only longer waves grow. Can a strong disturbance make shorter waves grow? We prove that for thermal beams of one temperature, the same along and across them, the linear threshold is exact at every amplitude: if every wave that fits in the periodic box is shorter than the critical length, the field energy stays below a fixed multiple of the initial free energy, which measures the disturbance, for as long as the solution exists. We assume collisionless electrons, fixed ions, no net current, no variation along the beams, a common temperature parameter in the frame of the box, and initial canonical momenta distributed as in the uniform beams. The result holds in one dimension and, with a modified bound, in two, where the proof uses a new entropy inequality on the torus and is partly computer-assisted; some cases with very fast unsymmetric relativistic beams remain open there. Beams colder along the drift can be linearly stable at every wavelength in this geometry and still have states that stay magnetized.
 
 ## Lean 4 Verification
 
-Lean 4 source: https://github.com/david44hello/paper_weibel_threshold_every_amplitude/tree/v2/lean (checked with lake comparator using nanoda 0.4.32; Palomar entry: https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000073&version=1). All 49 checked statements (Theorems 2, 4, 6, 7, 10, 14, 15, 19, 22 and 24, Proposition 3 with its form for a rectangle, Proposition 18(a), the first statement and the numerical example of Proposition 17, the conservation of energy and of the entropy at each canonical momentum, and the two facts that the uniform beams satisfy the definition of a solution) are proved unconditionally using only Lean's three standard axioms. The variance inequality on the circle (Lemma 16) is proved in Lean for continuously differentiable functions, as a step in the proof of Theorem 15. The simulations are not formalized in Lean.
+Lean 4 source: https://github.com/david44hello/paper_weibel_threshold_every_amplitude/tree/main/lean . All 49 checked statements (Theorems 2, 4, 6, 7, 10, 14, 15, 19 and 22, Proposition 3 with its form for a rectangle, Proposition 18(a), the first statement and the numerical example of Proposition 17, the conservation of energy and of the entropy at each canonical momentum, and the two facts that the uniform beams satisfy the definition of a solution) are proved unconditionally using only Lean's three standard axioms, and checked with lake comparator using nanoda 0.4.32. Lemmas 8, 9, 16 and 23 and Proposition 20 are proved in the form that the theorems need, Lemma 16 (the variance inequality on the circle) and Proposition 20 for continuously differentiable functions. Not formalized: in Proposition 1 the relative entropy term and the equality at time zero, Corollary 5, the remarks after Theorem 10, the second statement of Proposition 17 (electrons at rest between two beams), Propositions 18(b) and 21, in Section 6 the inequality for the barrier, its numerical values and the condition for states of small amplitude, some further remarks in the text, and the simulations. The files in lean/ use the numbers and names of version 2 of the paper: Theorem 24 there is Theorem 14(b) here, and the budget B there is the free energy F here.
+
+Theorem numbers as in version 3 of the paper.
+
+Palomar entry: https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000073&version=1
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_weibel_threshold_every_amplitude/
 
 ## Contents
 
-- `paper/weibel_threshold_every_amplitude_v2.pdf`: the paper (v2, 38 pages).
-- `paper/weibel_threshold_every_amplitude_v2.tex`: its LaTeX source.
-- `paper/figures/bound_use.pdf, paper/figures/beams_landscape.pdf`: the figures.
+- `paper/weibel_threshold_every_amplitude_v3.pdf`: the paper (v3, 46 pages).
+- `paper/weibel_threshold_every_amplitude_v3.tex`: its LaTeX source.
+- `paper/figures/threshold_map.pdf, paper/figures/colder_beams_map.pdf, paper/figures/beams_landscape.pdf, paper/figures/bound_use.pdf`: the figures.
 - `lean/`: the Lean 4 formalization.
+- `programs/`: the two programs that prove two steps of the paper with interval arithmetic (Appendices C and D.7), with their output.
 - `SHA256SUMS`: checksums of the files.
 
 Earlier versions remain available at their tags.
@@ -27,7 +34,7 @@ Earlier versions remain available at their tags.
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
-- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now, Apache License, Version 2.0.
+- The Lean 4 files, the folder `programs/` and the documentation of this repository: Copyright (C) Dave Goel 2026–now. Apache License, Version 2.0.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
